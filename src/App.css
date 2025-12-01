@@ -1,0 +1,111 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* App layout */
+.app-root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.container {
+  max-width: 720px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  gap: 1rem;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  backdrop-filter: blur(6px);
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; text-decoration: none; color: inherit }
+.nav-link { margin-left: 0.75rem; text-decoration: none }
+.nav-user { margin-right: 0.75rem; color: #333 }
+
+/* Forms */
+.form-card {
+  background: var(--card-bg, #071021);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem;
+  box-shadow: 0 8px 28px rgba(2,6,23,0.4);
+}
+.form-card h2 { margin-top: 0; margin-bottom: 0.5rem; font-size: 1.25rem }
+.form-card label { display:block; margin-top: 0.75rem; font-size: 0.95rem; color: var(--muted) }
+.form-card input {
+  width:100%;
+  padding:0.6rem 0.75rem;
+  margin-top:0.35rem;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: transparent;
+  color: var(--text);
+}
+.field { margin-bottom: 0.75rem }
+.value { padding: 0.5rem 0; color: var(--text) }
+
+.form-actions { margin-top: 1rem; display:flex; gap:0.5rem; align-items:center }
+.btn { background: var(--primary); color: white; border: none; padding: 0.55rem 0.9rem; border-radius: 10px; cursor: pointer; box-shadow: 0 8px 18px rgba(99,102,241,0.12) }
+.btn:hover { transform: translateY(-1px); filter: brightness(1.02) }
+.btn.alt { background: rgba(255,255,255,0.04); color: var(--text); box-shadow: none; border: 1px solid rgba(255,255,255,0.03) }
+.btn.small { padding:0.35rem 0.6rem; border-radius:6px }
+.link { margin-left: auto; text-decoration: none; color: var(--primary) }
+.error { color: var(--danger); margin-top: 0.5rem }
+.message { color: var(--success); margin-top:0.5rem }
+
+/* Utility */
+.card { background: transparent }
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .nav { padding: 0.5rem 0.75rem }
+  .container { padding: 0 0.75rem }
+  .form-card { padding: 1rem }
+}
+
